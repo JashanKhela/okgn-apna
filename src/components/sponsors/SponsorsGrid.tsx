@@ -27,7 +27,12 @@ const sponsors = [
   {
     name: "Khela Tech",
     description: "Powering local movements with digital innovation, automation, and tech for impact.",
-    logo: "/KhelaTech.png",
+    logo: "/Khela Tech.png",
+  },
+  {
+    name: "Samra Construction",
+    description: "Turning visions into reality and proud to support sports and community in the Okanagan.",
+    logo: "/samra-construction.png",
   },
 ];
 

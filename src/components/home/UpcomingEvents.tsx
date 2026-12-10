@@ -8,12 +8,21 @@ import Link from "next/link";
 
 const events = [
   {
-    title: "Apna Youth Boys & Girls Soccer Camp (8‑Week Program)",
+    title: "OKGN Winter Mix & Match Soccer Tournament",
+    description:
+      "Register individually and we will put you on a team. A fun, friendly day of indoor coed soccer open to all skill levels. 8 a side format, 40 minute games, $20 per player via e-Transfer.",
+    date: "Sunday, December 20, 12:00 PM to 8:00 PM",
+    location: "Rutland Indoor Soccer Dome, Kelowna",
+    image: "/WinterMixMatch.jpg",
+    slug: "winter-mix-match-soccer"
+  },
+  {
+    title: "Winter Adult Soccer Tournament Fundraiser",
     description:
       "A holiday indoor tournament bringing the community together to support youth soccer camps. Open to adult players of all experience levels. Balanced teams, competitive games, and a great cause.",
     date: "Sunday, December 28 — 4:00 PM to 8:00 PM",
     location: "Rutland Dome — 705 Rutland Rd North",
-    image: "/Winter.png",
+    image: "/WinterAdult.jpg",
     slug: "winter-adult-tournament"
   },
   {
@@ -44,7 +53,7 @@ export default function UpcomingEvents() {
         </p>
       </div>
 
-      <div className="grid gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="max-w-6xl mx-auto grid gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
         {events.map((event, i) => (
           <motion.div
             key={i}
@@ -55,12 +64,13 @@ export default function UpcomingEvents() {
           >
             <Card className="overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-shadow bg-white h-full flex flex-col
             pt-0">
-              <div className="relative w-full h-80">
+              <div className="relative w-full aspect-[3/4] bg-gray-50">
                 <Image
                   src={event.image}
                   alt={event.title}
                   fill
-                  className="object-cover"
+                  sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw"
+                  className="object-contain"
                 />
               </div>
               <CardHeader>
